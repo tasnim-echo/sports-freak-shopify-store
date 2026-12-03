@@ -2,7 +2,7 @@
     "sections": {
         "template": {
             "type": "contact",
-            "settings": []
+            "settings": {}
         }
     },
     "order": ["template"]
